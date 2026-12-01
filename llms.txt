@@ -51,6 +51,10 @@ This file is a discovery aid, not a replacement for the full articles or the sit
 
 - [Should Nigerian Founders Incorporate in Delaware Before Raising?](https://founders-knowledge.vercel.app/lessons/should-nigerian-founders-incorporate-in-delaware-before-raising/): A guide prompted by a Dear Founders community discussion, separating business readiness, due-diligence readiness, and investor-specific corporate structure requirements. Explains why Delaware may suit some US venture investors, ongoing obligations to verify, and questions Nigerian founders should ask before restructuring.
 
+## Supplier continuity and founder operations
+
+- [Your Supplier Can Stop You: What to Do When a Vendor Fails](https://founders-knowledge.vercel.app/lessons/supplier-failure-business-continuity/): Map critical suppliers and services, measure actual lead times, qualify a second source or substitute, and use a short incident playbook when a vendor fails. The article distinguishes agency-reported and provider-authored evidence from independent survey findings.
+
 ## AI and technology
 
 - [The Cheapest AI Model Is Not Always the Cheapest to Run](https://founders-knowledge.vercel.app/lessons/choose-ai-model-by-cost-per-successful-task/): A durable decision framework for comparing AI models by cost per successful task, output quality, latency, retries, human review, and pricing changes.
