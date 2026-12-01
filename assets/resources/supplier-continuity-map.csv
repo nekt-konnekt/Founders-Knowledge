@@ -1,0 +1,5 @@
+dependency,category,customer_promise_at_risk,primary_supplier,criticality,quoted_lead_time_days,measured_lead_time_days,usable_cover_days,backup_or_substitute,backup_status,switch_time_days,minimum_order_or_migration_cost,activation_trigger,owner,last_tested_date,notes
+Food-grade pouches,Physical input,Packaged orders cannot ship,Primary Packaging Ltd,High,7,18,12,Backup Pack Co,Sample order passed,4,25% higher unit cost,Usable cover falls below switch time plus buffer,Operations lead,2026-12-01,"Illustrative only; replace with measured data"
+Payment gateway,Digital service,Customers cannot complete checkout,Gateway A,High,NA,NA,2,Gateway B,Integration tested; settlement and refunds not tested,5,2 engineering days,Success rate falls below own baseline for 30 minutes,Engineering lead,2026-12-01,"Illustrative only; test webhooks and reconciliation before switching"
+Courier route,Logistics,Customer deliveries miss the promised window,Carrier A,Medium,2,4,1,Local courier network,Not qualified,2,Variable,Carrier misses the agreed pickup window twice,Operations lead,2026-12-01,"Illustrative only; confirm capacity and service area"
+,,,,,,,,,,,,,,,

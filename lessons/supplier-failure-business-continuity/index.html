@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical supplier-continuity map for small teams: measure real lead times, qualify alternatives, choose buffers and respond before a vendor failure reaches customers.">
+  <meta name="theme-color" content="#fff8ef">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.svg">
+  <title>Your Supplier Can Stop You: What to Do When a Vendor Fails — Founders Knowledge</title>
+  <link rel="canonical" href="https://founders-knowledge.vercel.app/lessons/supplier-failure-business-continuity/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"Your Supplier Can Stop You: What to Do When a Vendor Fails","description":"A practical supplier-continuity map for small teams: measure real lead times, qualify alternatives, choose buffers and respond before a vendor failure reaches customers.","mainEntityOfPage":"https://founders-knowledge.vercel.app/lessons/supplier-failure-business-continuity/","publisher":{"@type":"Organization","name":"Founders Knowledge","url":"https://founders-knowledge.vercel.app/"},"isPartOf":{"@type":"CreativeWorkSeries","name":"Founders Knowledge"},"datePublished":"2026-12-01","dateModified":"2026-12-01","inLanguage":"en"}
+  </script>
+  <meta property="og:site_name" content="Founders Knowledge">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Your Supplier Can Stop You: What to Do When a Vendor Fails">
+  <meta property="og:description" content="Map the dependency. Measure the lead time. Test the backup before the supplier fails.">
+  <meta property="og:url" content="https://founders-knowledge.vercel.app/lessons/supplier-failure-business-continuity/">
+  <meta property="og:image" content="https://founders-knowledge.vercel.app/assets/og/lessons/supplier-failure-business-continuity.svg">
+  <meta property="og:image:secure_url" content="https://founders-knowledge.vercel.app/assets/og/lessons/supplier-failure-business-continuity.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Founders Knowledge illustration showing a broken primary supplier route and a tested backup route">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Supplier Can Stop You: What to Do When a Vendor Fails">
+  <meta name="twitter:description" content="Map the dependency. Measure the lead time. Test the backup before the supplier fails.">
+  <meta name="twitter:image" content="https://founders-knowledge.vercel.app/assets/og/lessons/supplier-failure-business-continuity.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/analytics.js" defer></script>
+</head>
+<body class="lesson-page">
+  <a class="skip-link" href="#lesson-content">Skip to article</a>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Founders Knowledge home"><span class="brand-mark" aria-hidden="true">FK</span><span class="brand-name">Founders <b>Knowledge</b></span></a>
+    <nav aria-label="Article navigation"><a href="/library/">Knowledge library</a><a href="/#approach">Our approach</a></nav>
+    <a class="nav-cta" href="/library/">All knowledge</a>
+  </header>
+  <main id="lesson-content">
+    <section class="lesson-hero">
+      <a class="lesson-back" href="/library/">Back to the knowledge library</a>
+      <div class="lesson-cover">
+        <div class="lesson-cover-copy">
+          <p class="lesson-kicker"><span class="lesson-kicker-dot"></span> FOUNDER OPERATIONS <span class="lesson-separator">/</span> SUPPLY CONTINUITY</p>
+          <h1>Your supplier can stop you<span>.</span></h1>
+          <p class="lesson-dek">One late shipment or service outage can stop the customer promise. Map critical dependencies, measure real lead times, qualify a backup and respond before the failure spreads.</p>
+          <div class="lesson-meta"><span>◷ 12 minute read</span><span>✳ Practical founder guide</span><span>Scheduled 1 December 2026</span></div>
+        </div>
+        <div class="lesson-cover-art" aria-hidden="true">
+          <img src="/assets/og/lessons/supplier-failure-business-continuity.svg" alt="" style="width:100%;height:275px;max-width:100%;object-fit:contain;display:block;">
+        </div>
+      </div>
+      <div class="lesson-progress"><span></span></div>
+    </section>
+    <div class="lesson-layout">
+      <aside class="lesson-sidebar" aria-label="On this page">
+        <div class="lesson-sidebar-inner">
+          <p class="sidebar-label">IN THIS LESSON</p>
+          <a href="#dependency">01 <span>The hidden dependency</span></a>
+          <a href="#map">02 <span>Map what can stop</span></a>
+          <a href="#lead-time">03 <span>Measure real lead time</span></a>
+          <a href="#protection">04 <span>Choose the right protection</span></a>
+          <a href="#calculation">05 <span>Work the numbers</span></a>
+          <a href="#backup">06 <span>Qualify the backup</span></a>
+          <a href="#failure">07 <span>When a supplier fails</span></a>
+          <a href="#exercise">08 <span>Your 30-day exercise</span></a>
+          <a href="#sources">09 <span>Sources and limits</span></a>
+          <div class="sidebar-note"><span>✳</span><p>A backup supplier is useful only when you can switch to it before customers feel the failure.</p></div>
+        </div>
+      </aside>
+      <article class="lesson-body">
+        <div class="lesson-opening"><span class="opening-mark">“</span><p>Your supplier is not just a line in your expense sheet. It is a dependency inside your customer promise. When it misses a delivery, changes terms, fails a quality check or stops answering, the damage travels downstream: a product unavailable, a job delayed, a refund, idle staff, cash trapped in unfinished work. Many small businesses discover how dependent they are only after the dependency breaks.</p></div>
+
+        <section id="dependency" class="lesson-section">
+          <p class="section-number">01 — THE HIDDEN DEPENDENCY</p>
+          <h2>A supplier failure is a business continuity problem, not just a procurement problem.</h2>
+          <p>Supplier failure does not have to mean bankruptcy. It can be a missed delivery, a sudden price change, inconsistent quality, a lost licence, a transport interruption, a cyber incident, a staff shortage or a service that quietly stops working. The common feature is that something your business needs is no longer available at the time, price or quality your operation requires.</p>
+          <p>For a food business, that dependency might be packaging, cooking oil, cold storage or a delivery fleet. For a small software company, it might be a payment gateway, cloud database, SMS provider, identity service or the one contractor who understands a critical integration. A vendor can be digital and still be a supplier.</p>
+          <p>The right question is not, “Do we have many suppliers?” It is, “Which single failure can prevent us from delivering something a customer has already paid for?” A business may have twenty suppliers and still depend on one source for its most important input. Another may have one supplier for a low-value office item that can be replaced in an afternoon.</p>
+          <div class="lesson-callout callout-yellow"><span class="callout-icon">!</span><div><strong>Protect the customer promise, not every purchase order equally.</strong><p>Rank a dependency by the customer outcome it can stop, how quickly the business will feel the interruption, and how long a credible replacement takes to activate.</p></div></div>
+          <p>That is why supplier continuity belongs in operations, product reliability and cash planning—not only in the purchasing folder.</p>
+        </section>
+
+        <section id="map" class="lesson-section">
+          <p class="section-number">02 — MAP WHAT CAN STOP</p>
+          <h2>Map the work that depends on each supplier before you search for a backup.</h2>
+          <p>Start with the product or service your customer receives. Work backwards through the materials, systems and people required to deliver it. Include second-order dependencies where they matter: your packaging supplier may depend on imported film; your local distributor may depend on one truck owner; your software vendor may depend on a cloud region or an upstream API.</p>
+          <p>For each critical dependency, record six things:</p>
+          <ol>
+            <li><strong>The input or service:</strong> the exact item, system or capability you need—not just the supplier's company name.</li>
+            <li><strong>The customer promise at risk:</strong> which product, delivery, payment or workflow stops if it disappears.</li>
+            <li><strong>Your usable cover:</strong> stock that has passed inspection and is not already committed, or the amount of downtime the service can tolerate.</li>
+            <li><strong>The real replacement time:</strong> how long it takes to qualify, order, receive, integrate or migrate to another option.</li>
+            <li><strong>The alternative:</strong> a named source or substitute, and whether it has been tested.</li>
+            <li><strong>The owner and trigger:</strong> one person who watches the dependency and the signal that starts the continuity plan.</li>
+          </ol>
+          <div class="lesson-question-card">
+            <p><strong>Illustrative supplier map</strong><br>A Lagos food brand depends on one supplier for food-grade pouches. The pouches are not expensive, but without them the finished product cannot be packed or sold. The team has twelve usable days of stock, while the alternative supplier needs four days to switch and has not yet passed a quality test. The risk is not “packaging is late”. It is “a packaging delay longer than the usable cover can stop every affected order”.</p>
+            <p><strong>What the map reveals</strong><br>The business needs to qualify the alternative before the primary supplier fails, and it needs to compare the alternative's four-day switch time with its actual stock cover—not with the primary supplier's promised delivery date.</p>
+          </div>
+          <p>Download the <a href="/assets/resources/supplier-continuity-map.csv" download>Supplier Continuity Map worksheet (CSV)</a>. The sample rows are fictional examples. Replace them with your own suppliers, measured dates and customer commitments.</p>
+        </section>
+
+        <section id="lead-time" class="lesson-section">
+          <p class="section-number">03 — MEASURE REAL LEAD TIME</p>
+          <h2>A supplier's quote is not the same as usable stock arriving at your business.</h2>
+          <p>Lead time is often recorded as the number a supplier gives you: “seven days”. But your business cannot use an input when the supplier sends a message saying it is ready. It can use the input after the order is confirmed, the item is produced or picked, transport is arranged, any required documentation and clearance are completed, the goods arrive, and your team checks that the quantity and quality are acceptable.</p>
+          <p>For imported inputs in Nigeria, the clock can include foreign-exchange arrangements, export documentation, vessel or flight schedules, port handling, customs processing and inland transport. Local sourcing has different risks: seasonal availability, truck capacity, road conditions, power interruptions and the distance between the supplier and your business. A domestic supplier is not automatically a predictable supplier.</p>
+          <p>At a June 2026 policy dialogue, the Raw Materials Research and Development Council's Director-General said that about 70% of raw materials used by Nigerian manufacturers were imported. That is an agency-reported statement from the event, not an independently audited national supply-use estimate. It is a useful reminder to examine currency and import-route exposure in addition to the supplier's own reliability.</p>
+          <p>A DHL Nigeria procurement article published on 23 September 2026 also distinguishes quoted delivery times from end-to-end lead time and describes road, seasonal and transport-capacity variability in local sourcing. DHL is a logistics provider and the article is company-authored; use it as an operator observation, not as an independent survey or a universal delivery benchmark.</p>
+          <p>Record the dates for each purchase order or service incident:</p>
+          <ul>
+            <li>Order requested and accepted</li>
+            <li>Supplier confirmed the quantity and completion date</li>
+            <li>Goods or service became ready</li>
+            <li>Dispatch or handover occurred</li>
+            <li>Goods arrived or service was restored</li>
+            <li>Inspection passed and the input became usable</li>
+          </ul>
+          <p>Compare the supplier's promise with the dates you observed. Keep the median and the slow end of the range. Averages can hide the late deliveries that actually stop production. A small team does not need a forecasting department; it needs an honest record of what happened on its last orders.</p>
+        </section>
+
+        <section id="protection" class="lesson-section">
+          <p class="section-number">04 — CHOOSE THE RIGHT PROTECTION</p>
+          <h2>There are four ways to reduce dependence. A second supplier is only one of them.</h2>
+          <h3>1. Hold a buffer when time is the main risk.</h3>
+          <p>Extra stock can absorb a delay while the supplier completes the order or while you activate another route. It works best for inputs that store safely, have predictable demand and do not consume too much cash. It works badly for perishable goods, fast-obsolescing components, items with volatile prices or inventory that already ties up money the business needs for payroll and operations.</p>
+          <h3>2. Qualify a second source when replacement is possible.</h3>
+          <p>A second supplier can reduce dependence, but only if it can provide the same critical specification, at a usable quantity, within the time you need. A contact in your phone is not a backup. An untested API integration, an unapproved food-contact material or a supplier who cannot meet your minimum volume is not a ready alternative.</p>
+          <h3>3. Approve a substitute when the specification allows it.</h3>
+          <p>Sometimes the safest alternative is not another supplier of the same item. It is a different packaging size, a compatible component, a second delivery route or a manual process that keeps the customer outcome available. Test substitutions before using them in production. A cheaper substitute that creates quality failures can make the interruption worse.</p>
+          <h3>4. Redesign the dependency when the input is too fragile.</h3>
+          <p>Standardise components, remove a single point of failure, keep data portable, document an integration, or change the workflow so one external service is not required for every transaction. This may take longer than buying extra stock, but it can reduce the ongoing cost of maintaining a workaround.</p>
+          <p>Do not build redundancy everywhere. Two suppliers for every low-value item create more administration, more quality checks and more working-capital demands. Protect the dependencies that can stop a meaningful customer promise.</p>
+        </section>
+
+        <section id="calculation" class="lesson-section">
+          <p class="section-number">05 — WORK THE NUMBERS</p>
+          <h2>Size the buffer against observed lead time and the time it takes to switch.</h2>
+          <p>A simple reorder point is:</p>
+          <div class="lesson-question-card">
+            <p><strong>Reorder point = expected usage during replenishment lead time + safety stock</strong></p>
+            <p>For a basic example, if you use 20 units a day, replenishment takes 18 days, and you hold a three-day buffer, the reorder point is 20 × 18 + 20 × 3 = <strong>420 units</strong>.</p>
+          </div>
+          <p>Now compare that with a plan based on the supplier's seven-day quote. The same calculation gives 20 × 7 + 60 = 200 units. If the actual lead time is 18 days, the quote-based plan is short by 220 units before the next delivery becomes usable.</p>
+          <p>All figures in this example are fictional teaching assumptions, not Nigerian inventory benchmarks. The point is the direction of the error: when your planning number excludes transport, clearance, inspection or supplier delays, the buffer is smaller than the business thinks it is.</p>
+          <p>For a supplier-failure scenario, also calculate how long it takes to switch. If you have ten days of usable stock but the alternative needs fourteen days to qualify and deliver, you still have a four-day gap. You can close that gap with an earlier trigger, a faster substitute, a temporary allocation plan or a larger buffer—but each choice has a cost.</p>
+          <p>For a software or service vendor, replace “days of stock” with “hours of tolerated downtime” and “switch lead time”. Include data export, account ownership, integration work, DNS changes, customer communication and reconciliation. A migration plan that has never been rehearsed is an assumption, not a tested backup.</p>
+        </section>
+
+        <section id="backup" class="lesson-section">
+          <p class="section-number">06 — QUALIFY THE BACKUP</p>
+          <h2>Make the alternative real before the emergency.</h2>
+          <p>Run a small, paid test order or a limited production trial. Confirm the exact specification, sample quality, quantity, actual lead time, minimum order, payment terms, delivery route and the person who will handle an urgent issue. Record what passed and what did not.</p>
+          <p>For a technology supplier, test the equivalent questions: can you export your data in a usable format; do you control the domain and account; can another provider support the integration; do you have the required credentials; what happens to webhooks, scheduled jobs, identity records and customer history; and who can approve the switch?</p>
+          <p>Do not assume that a supplier can finance a sudden increase in your order. The IFC's 2021 Sourcing2Equal Kenya study examined 571 SMEs and identified barriers including access to capital, operational capacity, networks and information. The study is specific to Kenyan women-owned SMEs and corporate procurement, not a survey of all African suppliers. Its practical lesson for buyers is still relevant: a supplier base is only as resilient as the businesses capable of fulfilling the work. Clear specifications, realistic forecasts, timely payment and proportionate qualification help a smaller alternative become a usable source.</p>
+          <p>Reliability is a two-way operating relationship. If you regularly pay late, change quantities at the last minute or ask a supplier to hold stock without a firm commitment, you may be creating the working-capital pressure that makes your own supply less reliable. Agree terms you can meet, confirm orders in writing and share changes early.</p>
+          <div class="lesson-callout callout-yellow"><span class="callout-icon">✳</span><div><strong>Test the switch, not just the supplier.</strong><p>A backup is ready only when your team has completed the steps required to use it and can still meet the customer's specification.</p></div></div>
+        </section>
+
+        <section id="failure" class="lesson-section">
+          <p class="section-number">07 — WHEN A SUPPLIER FAILS</p>
+          <h2>Use a short incident playbook. Do not improvise in the middle of a customer promise.</h2>
+          <ol>
+            <li><strong>Confirm what failed.</strong> Is the supplier late, out of stock, unable to meet quality, under a payment hold, affected by a route disruption or no longer operating? Ask for a written status and a realistic next update. Do not treat an optimistic estimate as confirmed supply.</li>
+            <li><strong>Calculate usable cover.</strong> Count stock that has passed inspection and is not already committed. For a service, confirm how long the current system can operate without the supplier. Do not count rejected, expired, reserved or inaccessible inventory as available.</li>
+            <li><strong>Protect existing customer commitments.</strong> Stop promising delivery dates you cannot support. Decide which orders can be fulfilled, which need an approved substitute and which customers need an early update. Use a consistent allocation rule rather than quietly favouring the loudest customer.</li>
+            <li><strong>Activate the tested route.</strong> Contact the qualified alternative, place the test or emergency order, confirm capacity and agree the handover. If the alternative has not been tested, treat it as a new supplier—not as a guaranteed rescue.</li>
+            <li><strong>Control the money and records.</strong> Reconcile supplier advances, unpaid invoices, purchase orders, goods in transit, inventory, work in progress and customer orders. For a software provider, preserve logs and transaction references before changing integrations. A supplier outage must not create duplicate payments or untraceable stock.</li>
+            <li><strong>Communicate with a next update time.</strong> Tell affected customers what is known, what option is available and when you will update them again. Do not promise a recovery time that the supplier has not confirmed.</li>
+            <li><strong>Update the dependency map.</strong> Record the cause, actual delay, cost, customer impact, switch time and what the backup test revealed. Change the reorder trigger, supplier terms or product design if the incident exposed a real weakness.</li>
+          </ol>
+          <p>The goal is not to pretend disruptions can be eliminated. It is to stop one supplier's problem from becoming an uncontrolled customer, cash and reputation problem for your business.</p>
+        </section>
+
+        <section id="exercise" class="lesson-section">
+          <p class="section-number">08 — YOUR 30-DAY EXERCISE</p>
+          <h2>Build a small continuity system in four weeks.</h2>
+          <div class="lesson-question-card">
+            <p><strong>Week 1 — Map.</strong> List the suppliers and services that can stop a customer outcome. Start with the three most critical. Name the exact input, the customer promise at risk, current cover and one owner.</p>
+            <p><strong>Week 2 — Measure.</strong> Reconstruct the actual lead time from recent purchase orders or service incidents. Separate quoted time from the point at which stock or service was usable. Record the slow end of the range.</p>
+            <p><strong>Week 3 — Qualify.</strong> Find one realistic alternative for the most critical dependency. Test its specification, capacity, payment terms and switch process with a small order or controlled exercise.</p>
+            <p><strong>Week 4 — Rehearse.</strong> Run a tabletop exercise: the primary supplier is unavailable for two weeks. Who makes the call? What do you allocate? What do you tell customers? Which records and payments must be reconciled? What would stop the backup from working?</p>
+          </div>
+          <p>At the end of the month, you should have a short supplier map, measured lead times, one tested backup for a critical dependency and a named person who knows when to activate it. That is more useful than a long vendor list nobody has checked.</p>
+          <p><strong>Do this today:</strong> name the one supplier or service whose failure would stop your most important customer promise. Find out how many days or hours you can continue without it—and how long a real replacement would take.</p>
+        </section>
+
+        <section id="sources" class="lesson-section">
+          <p class="section-number">09 — SOURCES AND LIMITS</p>
+          <h2>What the evidence supports—and what it does not.</h2>
+          <ul>
+            <li><a href="https://360.rmrdc.gov.ng/rmrdc-man-nigeria-customs-advocate-for-improved-local-raw-material-utilization-for-industrial-growth/" target="_blank" rel="noopener noreferrer">Raw Materials Research and Development Council / Raw Materials 360, 18 June 2026</a>. Reports remarks by the RMRDC Director-General at a MAN policy dialogue, including the statement that about 70% of raw materials used by Nigerian manufacturers were imported. This is an agency-reported statement, not an independently audited national estimate.</li>
+            <li><a href="https://www.dhl.com/discover/en-ng/logistics-advice/logistics-insights/procurement-planning-for-nigerian-manufacturers" target="_blank" rel="noopener noreferrer">DHL Nigeria, “Procurement Planning for Nigerian Manufacturers: Beyond Quoted Lead Times”, 23 September 2026</a>. A logistics-provider article describing end-to-end lead-time components and local transport variability. Its operational observations are not a representative survey or universal delivery benchmark.</li>
+            <li><a href="https://www.ifc.org/en/insights-reports/2021/sourcing2equal-study-kenya" target="_blank" rel="noopener noreferrer">IFC, Sourcing2Equal Kenya: Barriers and Approaches to Increase Access to Markets for Women-Owned Businesses, 2021</a>. The study covers 571 Kenyan SMEs and describes capital, operational-capacity, network and information barriers. It is country- and population-specific; it is not a census of African suppliers.</li>
+            <li><a href="https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final" target="_blank" rel="noopener noreferrer">NIST SP 800-161 Rev. 1, Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations, updated 1 November 2024</a>. Supports risk-based assessment and monitoring of technology products and services. Its scope is cybersecurity supply-chain risk; it is not a general small-business procurement standard.</li>
+          </ul>
+          <p>The supplier map, reorder-point example and incident playbook are Founders Knowledge editorial methods. The worked numbers are fictional teaching assumptions, not market averages, and the article does not claim that one backup supplier eliminates disruption risk.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">FK</span><span>Founders <b>Knowledge</b></span></div><p>Practical knowledge for people building products and businesses.</p><div class="footer-links"><a href="/library/">Knowledge library</a><a href="/#approach">Our approach</a></div></footer>
+</body>
+</html>
