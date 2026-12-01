@@ -2,7 +2,7 @@
 <title id="title">Your Supplier Can Stop You</title>
 <desc id="desc">An illustrated primary supplier route breaks before reaching a business, while a tested backup supplier keeps the route open.</desc>
 <rect width="1200" height="630" fill="#fff8ef"/>
-<path d="M40 40H1160V590H40Z" fill="none" stroke="#202938" stroke-width="8" rx="30"/>
+<rect x="40" y="40" width="1120" height="550" rx="30" fill="none" stroke="#202938" stroke-width="8"/>
 <text x="78" y="105" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#202938">FOUNDERS KNOWLEDGE  /  OPERATIONS</text>
 <text x="78" y="190" font-family="Arial,sans-serif" font-size="66" font-weight="900" fill="#202938">YOUR SUPPLIER</text>
 <text x="78" y="264" font-family="Arial,sans-serif" font-size="66" font-weight="900" fill="#202938">CAN STOP YOU.</text>
