@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Your Supplier Can Stop You</title>
+<desc id="desc">An illustrated primary supplier route breaks before reaching a business, while a tested backup supplier keeps the route open.</desc>
+<rect width="1200" height="630" fill="#fff8ef"/>
+<path d="M40 40H1160V590H40Z" fill="none" stroke="#202938" stroke-width="8" rx="30"/>
+<text x="78" y="105" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#202938">FOUNDERS KNOWLEDGE  /  OPERATIONS</text>
+<text x="78" y="190" font-family="Arial,sans-serif" font-size="66" font-weight="900" fill="#202938">YOUR SUPPLIER</text>
+<text x="78" y="264" font-family="Arial,sans-serif" font-size="66" font-weight="900" fill="#202938">CAN STOP YOU.</text>
+<text x="82" y="315" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#202938">MAP THE RISK. TEST THE BACKUP.</text>
+<g transform="translate(780 92)">
+  <rect x="0" y="0" width="330" height="178" rx="24" fill="#f6c94b" stroke="#202938" stroke-width="7"/>
+  <path d="M28 77L165 20L302 77V150H28Z" fill="#fff8ef" stroke="#202938" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="62" y="92" width="56" height="58" rx="6" fill="#ff8a52" stroke="#202938" stroke-width="6"/>
+  <rect x="140" y="90" width="52" height="60" rx="6" fill="#7bd4bd" stroke="#202938" stroke-width="6"/>
+  <rect x="215" y="91" width="54" height="59" rx="6" fill="#b8a3ff" stroke="#202938" stroke-width="6"/>
+  <text x="165" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#202938">PRIMARY SUPPLIER</text>
+</g>
+<g transform="translate(810 350)">
+  <rect x="0" y="0" width="300" height="154" rx="22" fill="#7bd4bd" stroke="#202938" stroke-width="7"/>
+  <path d="M28 68L150 17L272 68V128H28Z" fill="#fff8ef" stroke="#202938" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="68" y="82" width="46" height="46" rx="5" fill="#f6c94b" stroke="#202938" stroke-width="6"/>
+  <rect x="133" y="82" width="46" height="46" rx="5" fill="#ff8a52" stroke="#202938" stroke-width="6"/>
+  <rect x="198" y="82" width="46" height="46" rx="5" fill="#b8a3ff" stroke="#202938" stroke-width="6"/>
+  <text x="150" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#202938">TESTED BACKUP</text>
+</g>
+<g fill="none" stroke="#202938" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M560 183H690"/>
+  <path d="M710 183H748" stroke="#ff8a52" stroke-dasharray="14 15"/>
+  <path d="M695 160L718 206M718 160L695 206" stroke="#e64b3f" stroke-width="12"/>
+  <path d="M560 183C655 183 660 430 780 430" stroke="#7bd4bd"/>
+</g>
+<g transform="translate(70 385)">
+  <rect x="0" y="0" width="410" height="120" rx="24" fill="#b8a3ff" stroke="#202938" stroke-width="7"/>
+  <text x="205" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="900" fill="#202938">YOUR BUSINESS</text>
+  <text x="205" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#202938">CUSTOMER PROMISE</text>
+</g>
+<g transform="translate(570 505)">
+  <rect x="0" y="0" width="170" height="54" rx="27" fill="#ff8a52" stroke="#202938" stroke-width="5"/>
+  <text x="85" y="35" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="900" fill="#202938">CONTINUITY</text>
+</g>
+<circle cx="1090" cy="545" r="27" fill="#f6c94b" stroke="#202938" stroke-width="6"/>
+<path d="M1077 545L1087 555L1105 533" fill="none" stroke="#202938" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
