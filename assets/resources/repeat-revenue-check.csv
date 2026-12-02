@@ -1,0 +1,3 @@
+customer_id,first_order_date,first_product_or_job,first_order_value_ngn,normal_cycle_days,next_purchase_trigger,repeat_window_start,repeat_window_end,customer_value_observed,next_offer,follow_up_owner,follow_up_status,second_paid_order_date,second_order_value_ngn,second_order_variable_cost_ngn,second_order_contribution_ngn,reason_no_repeat
+CUST-001,2026-11-03,Packaging cartons,80000,30,Stock below two weeks,2026-11-24,2026-12-08,"First four cartons delivered on time; customer confirmed receipt","Quote same four-carton reorder",Amina,Contact due,,,,,
+,,,,,,,,,,,,,,,
