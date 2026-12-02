@@ -59,3 +59,8 @@ This file is a discovery aid, not a replacement for the full articles or the sit
 ## Marketplaces and business models
 
 - [Your Marketplace Is Only as Strong as the Economics of Participating in It](https://founders-knowledge.vercel.app/lessons/marketplace-supplier-economics/): A founder framework for assessing customer value, supplier viability, platform sustainability, active supply, and the trade-offs hidden behind commission rates. Uses the October 2026 Lagos ride-hailing dispute as a case study and distinguishes reported claims from verified outcomes.
+
+
+## Customer retention and repeat revenue
+
+- [The Second Sale: Turning One Customer Into Repeat Revenue](https://founders-knowledge.vercel.app/lessons/the-second-sale-repeat-revenue/): A practical method for finding a customer's next job, setting a fair repeat-purchase window, measuring eligible cohorts, and protecting contribution margin on second orders. The worked naira example is illustrative, not a market benchmark.
