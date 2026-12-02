@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="The Second Sale: Turning One Customer Into Repeat Revenue">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="64" y="42" width="58" height="58" rx="12" fill="#1d7fe0"/>
+  <text x="93" y="82" text-anchor="middle" fill="#ffffff" font-family="Space Grotesk, Arial, sans-serif" font-size="35" font-weight="700">FK</text>
+  <text x="142" y="83" fill="#171717" font-family="Space Grotesk, Arial, sans-serif" font-size="45" font-weight="700">Founders Knowledge</text>
+  <text x="64" y="210" fill="#12263a" font-family="Space Grotesk, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-3">THE SECOND</text>
+  <text x="64" y="306" fill="#12263a" font-family="Space Grotesk, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-3">SALE</text>
+  <rect x="66" y="368" width="350" height="150" rx="24" fill="#e8f3ff" stroke="#12263a" stroke-width="5"/>
+  <text x="98" y="416" fill="#1668b8" font-family="Space Grotesk, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">FIRST SALE</text>
+  <text x="98" y="465" fill="#12263a" font-family="Space Grotesk, Arial, sans-serif" font-size="34" font-weight="700">They bought once.</text>
+  <path d="M455 444 C500 350 590 350 635 444" fill="none" stroke="#1d7fe0" stroke-width="13" stroke-linecap="round"/>
+  <path d="M612 414 L638 444 L602 453" fill="none" stroke="#1d7fe0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="676" y="368" width="454" height="150" rx="24" fill="#c8f04b" stroke="#12263a" stroke-width="5"/>
+  <text x="710" y="416" fill="#1668b8" font-family="Space Grotesk, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2">SECOND SALE</text>
+  <text x="710" y="465" fill="#12263a" font-family="Space Grotesk, Arial, sans-serif" font-size="34" font-weight="700">Earn the next order.</text>
+  <circle cx="1080" cy="170" r="54" fill="#ffd9c4" stroke="#12263a" stroke-width="5"/>
+  <path d="M1054 171 L1073 190 L1109 145" fill="none" stroke="#12263a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="578" fill="#12263a" font-family="Space Grotesk, Arial, sans-serif" font-size="25" font-weight="600">Find the next job. Respect the buying cycle. Protect the margin.</text>
+</svg>
