@@ -1,0 +1,8 @@
+stage,definition,required_evidence,owner,next_action,cohort_source,signup_date,last_meaningful_action,commercial_commitment,amount_and_currency,reason_lost,follow_up_date
+Attention,Visited the offer,Source and landing-page event,,,,,,,,,
+Contact permission,Valid opted-in contact,Consent and valid contact route,,,,,,,,,
+Problem confirmed,Described a recent costly occurrence,Interview notes and current workaround,,,,,,,,,
+Time committed,Attended a scheduled session,Attendance and completed action,,,,,,,,,
+Operational test,Used product in a real workflow,Observed completion and failure,,,,,,,,,
+Commercial commitment,Paid or made a documented order,Payment/order evidence and terms,,,,,,,,,
+Value realised,Returned or renewed,Repeat usage or renewal record,,,,,,,,,
