@@ -4,9 +4,9 @@
 
 # ✳ Founders Knowledge
 
-### Build with more clarity.
+### Independent thinking for African builders.
 
-A practical knowledge centre for founders — lessons, frameworks, field notes, and guides organized around real founder problems, not publishing dates.
+An independent knowledge publication for people building businesses, products and technology in Africa. Evidence-led essays, practical field guides and sharp perspectives for the decisions behind the work.
 
 [![Live Site](https://img.shields.io/badge/🌐_Live_Site-Founders_Knowledge-7C3AED?style=for-the-badge)](https://founders-knowledge.vercel.app/)
 [![Built with HTML](https://img.shields.io/badge/HTML5-static_site-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -82,8 +82,8 @@ PostHog is configured in the site source for page views and focused events, incl
 
 ## 🧱 Principles
 
-- **Problem-first navigation** — organize by the question, not the date.
-- **Reusable knowledge** — create assets people can return to.
+- **Editorial independence** — investigate the mechanism behind the headline, not just the announcement.
+- **Africa-aware perspective** — understand local markets, constraints and routes to growth.
 - **Useful over frequent** — publish when there is something worth keeping.
 - **Evidence-aware writing** — distinguish facts, hypotheses, and opinion.
 - **Static-first** — keep the system simple until the work demands more.
