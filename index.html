@@ -3,352 +3,154 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Founders Knowledge is a practical knowledge centre for founders: clear lessons, useful frameworks, and better decisions for the work of building.">
-  <meta name="theme-color" content="#fff8ef">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.svg">
-  <title>Founders Knowledge — Built by founders, for founders</title>
+  <meta name="theme-color" content="#f4f2eb">
+  <meta name="description" content="Independent thinking for people building in Africa. Evidence-led essays, practical field guides and sharper perspectives on business, products and technology.">
   <link rel="canonical" href="https://founders-knowledge.vercel.app/">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://founders-knowledge.vercel.app/#organization",
-        "name": "Founders Knowledge",
-        "url": "https://founders-knowledge.vercel.app/",
-        "description": "Independent, practical knowledge for African founders building products, businesses and better futures."
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://founders-knowledge.vercel.app/#website",
-        "url": "https://founders-knowledge.vercel.app/",
-        "name": "Founders Knowledge",
-        "publisher": { "@id": "https://founders-knowledge.vercel.app/#organization" },
-        "inLanguage": "en"
-      }
-    ]
-  }
-  </script>
-<meta property="og:site_name" content="Founders Knowledge">
-<meta property="og:locale" content="en_US">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Founders Knowledge — Build with more clarity.">
-<meta property="og:description" content="A practical knowledge centre for founders: clear lessons, useful frameworks, and better decisions for the work of building.">
-<meta property="og:url" content="https://founders-knowledge.vercel.app/">
-<meta property="og:image" content="https://wsrv.nl/?url=https%3A%2F%2Ffounders-knowledge.vercel.app%2Fassets%2Fog%2Ffounders-knowledge.svg&output=png&w=1200&h=630&fit=cover&maxage=1y">
-<meta property="og:image:secure_url" content="https://wsrv.nl/?url=https%3A%2F%2Ffounders-knowledge.vercel.app%2Fassets%2Fog%2Ffounders-knowledge.svg&output=png&w=1200&h=630&fit=cover&maxage=1y">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Founders Knowledge — Build with more clarity. — branded Founders Knowledge social preview">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Founders Knowledge — Build with more clarity.">
-<meta name="twitter:description" content="A practical knowledge centre for founders: clear lessons, useful frameworks, and better decisions for the work of building.">
-<meta name="twitter:image" content="https://wsrv.nl/?url=https%3A%2F%2Ffounders-knowledge.vercel.app%2Fassets%2Fog%2Ffounders-knowledge.svg&output=png&w=1200&h=630&fit=cover&maxage=1y">
-<meta name="twitter:image:alt" content="Founders Knowledge — Build with more clarity. — branded Founders Knowledge social preview">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css">
-  <link rel="stylesheet" href="/assets/home-editorial.css">
-  <link rel="stylesheet" href="/assets/editorial-refinement.css">
-
-  <style>
-    /* Newsletter signup — page-local, honest "coming soon" state (no backend yet). */
-    .newsletter{background:transparent;border-top:none}
-    .newsletter-panel{max-width:1240px;margin:auto;background:var(--ink);color:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(28px,5vw,58px);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(26px,4vw,54px)}
-    .newsletter-copy .eyebrow{color:#a9d6ff}
-    .newsletter-copy h2{font:600 clamp(30px,4vw,48px)/1.06 var(--display);letter-spacing:-.04em;margin:0 0 16px}
-    .newsletter-copy h2 span{color:var(--yellow)}
-    .newsletter-copy>p{max-width:440px;color:#d7e9f8;font-size:14px;line-height:1.75;margin:0 0 8px}
-    .newsletter-form{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px);box-shadow:0 16px 38px rgba(0,0,0,.35);transform:rotate(1deg)}
-    .newsletter-form label{display:block;font:700 11px var(--display);letter-spacing:.1em;margin-bottom:8px}
-    .newsletter-form input{width:100%;box-sizing:border-box;border:1.5px solid var(--line-strong);border-radius:12px;padding:13px 15px;font:500 15px var(--body);margin-bottom:12px}
-    .newsletter-form input:focus{outline:3px solid var(--lilac)}
-    .newsletter-form button{width:100%;border:1px solid var(--line-strong);border-radius:12px;padding:13px 17px;background:var(--yellow);font:600 15px var(--display);cursor:not-allowed;opacity:.55}
-    .newsletter-soon{margin:12px 0 0;font-size:12px;line-height:1.6;color:var(--muted)}
-    .newsletter-soon strong{color:var(--ink-soft)}
-    @media(max-width:860px){.newsletter-panel{grid-template-columns:1fr}}
-    @media(max-width:650px){.newsletter-form{transform:none}}
-  </style>
-
-<script src="/assets/analytics.js" defer></script>
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/fk-editorial.css">
+  <title>Founders Knowledge — Independent thinking for African builders</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Founders Knowledge">
+  <meta property="og:title" content="Founders Knowledge — Independent thinking for African builders">
+  <meta property="og:description" content="Evidence-led essays, practical field guides and sharper perspectives on building in Africa.">
+  <meta property="og:url" content="https://founders-knowledge.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Founders Knowledge","url":"https://founders-knowledge.vercel.app/","description":"Independent knowledge for people building businesses, products and technology in Africa."}
+  </script>
+  <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="Founders Knowledge home">
-      <span class="brand-mark" aria-hidden="true">FK</span>
-      <span class="brand-name">Founders <b>Knowledge</b></span>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-label="Founders Knowledge home">
+      <span class="wordmark-symbol">F<span>K</span></span>
+      <span class="wordmark-name">FOUNDERS<br>KNOWLEDGE</span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="/library/">All knowledge</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/library/">The library</a>
       <a href="/briefings/">Briefings</a>
       <a href="/product-discovery/">Product discovery</a>
-      <a href="#approach">Our approach</a>
     </nav>
-    <a class="nav-cta" href="/product-discovery/">Discover products ↗</a>
+    <a class="masthead-link" href="/library/">Explore the work <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">＋</button>
   </header>
 
-  <main id="main">
-    <section class="hero">
-      <div class="hero-copy-wrap">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT KNOWLEDGE FOR AFRICAN BUILDERS</p>
-        <h1>Build better.<br><span class="highlight-word">Think bigger.</span></h1>
-        <p class="hero-copy">Practical knowledge for the real work of building a business. Learn how to find customers, make better products, earn revenue and build companies that last.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="/library/">Explore the library ↗</a>
-          <a class="button button-secondary" href="/lessons/why-should-users-choose-your-product/">Start with a lesson ↗</a>
+  <main id="content">
+    <section class="opening">
+      <div class="opening-topline">
+        <span>INDEPENDENT KNOWLEDGE FOR AFRICAN BUILDERS</span>
+        <span class="issue-date">IDEAS FOR THE WORK AHEAD <i>●</i></span>
+      </div>
+      <div class="opening-grid">
+        <div class="opening-copy">
+          <p class="section-index"><span>01</span> THE BIGGER PICTURE</p>
+          <h1>Building is hard.<br><em>Think clearly.</em></h1>
+          <p class="opening-deck">The decisions behind a business matter as much as the idea. We examine what works, what doesn't, and what builders should pay attention to next.</p>
+          <a class="text-link" href="/library/">Enter the knowledge library <span>↗</span></a>
+          <div class="opening-foot">
+            <span class="foot-mark">FK / 001</span>
+            <span>Business · Products · Distribution · Technology</span>
+          </div>
         </div>
-        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Original lessons · Field guides · Founder investigations</span></div>
+        <a class="cover-story" href="/lessons/everyone-is-building-who-is-winning/" aria-label="Read Everyone is building. Who is actually winning?">
+          <div class="cover-art">
+            <div class="cover-art-top"><span>THE BUILDER'S QUESTION</span><span>VOL. 01 / FIELD NOTE</span></div>
+            <div class="cover-graphic">
+              <div class="graphic-orbit orbit-a"></div><div class="graphic-orbit orbit-b"></div>
+              <div class="graphic-grid"></div>
+              <div class="graphic-stamp">WHO<br>WINS?</div>
+              <div class="graphic-caption">THE PRODUCT<br>IS NOT THE WHOLE BUSINESS.</div>
+            </div>
+            <div class="cover-art-bottom"><span>FK RESEARCH &amp; PERSPECTIVE</span><span>READ THE STORY ↗</span></div>
+          </div>
+          <div class="cover-meta"><span>FEATURED / AI, DISTRIBUTION &amp; CAPITAL</span><span>07 MIN READ</span></div>
+          <h2>Everyone is building.<br><em>Who is actually winning?</em></h2>
+          <p>AI has made software cheaper to create. It hasn't made customers easier to reach, convince or keep.</p>
+        </a>
       </div>
-      <div class="hero-art" aria-label="A preview of practical founder knowledge">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-sticker sticker-top"><span class="sticker-spark">✳</span> LESS NOISE</div>
-        <article class="float-card card-question">
-          <span class="mini-label">THE QUESTION</span>
-          <span class="question-mark">?</span>
-          <h2>Why should<br>they choose you?</h2>
-          <span class="card-underline"></span>
-        </article>
-        <article class="float-card card-note">
-          <span class="note-top"><span class="note-dot"></span> A FOUNDER NOTE</span>
-          <p>Start with the problem.<br><strong>Not the feature list.</strong></p>
-          <span class="note-lines"><i></i><i></i><i></i></span>
-        </article>
-        <article class="float-card card-framework">
-          <div class="framework-icon" aria-hidden="true"></div>
-          <div><span class="mini-label">A BETTER NEXT STEP</span><strong>Understand<br>the alternative.</strong></div>
-        </article>
-        <div class="art-caption">THINK CLEARLY. BUILD DELIBERATELY.</div>
-      </div>
+      <div class="opening-rule"><span>01 — 04</span><span>KNOWLEDGE THAT MOVES THE WORK FORWARD</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="library section" id="library">
+    <section class="editorial-strip" aria-label="Our editorial focus">
+      <span>LESS ANNOUNCEMENT</span><b>✳</b><span>MORE UNDERSTANDING</span><b>✳</b><span>LESS HYPE</span><b>✳</b><span>BETTER DECISIONS</span><b>✳</b><span>MORE PROGRESS</span>
+    </section>
+
+    <section class="latest-section section-pad">
       <div class="section-heading">
-        <div><p class="eyebrow">THE KNOWLEDGE LIBRARY</p><h2>Start with the<br><span>problem you're solving.</span></h2></div>
-        <p>Not a chronological feed. A growing library organized around the questions founders actually face.</p>
+        <div><p class="section-index"><span>02</span> RECENT THINKING</p><h2>Worth your<br><em>attention.</em></h2></div>
+        <a class="text-link" href="/library/">View all knowledge <span>↗</span></a>
       </div>
-
-      <div class="category-grid">
-        <a class="category-card category-live" href="/lessons/everyone-is-building-who-is-winning/">
-          <span class="category-icon icon-pink" aria-hidden="true">✳</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · AI, DISTRIBUTION &amp; CAPITAL</span>
-          <h3>Everyone is building. Who is actually winning?</h3>
-          <p>AI lowers the cost of making software. Customer trust, distribution, and demand remain hard to earn.</p>
-          <span class="category-bottom"><span>Read the editorial</span><span>7 min read</span></span>
+      <div class="story-list">
+        <a class="story-row" href="/lessons/list-at-home-or-list-abroad/">
+          <span class="story-number">01</span><div class="story-type">CAPITAL<br>&amp; EXITS</div>
+          <div class="story-main"><h3>List at home or list abroad?</h3><p>A closer look at African fintech listings, what was sold, who bought it, and what the headlines leave out.</p></div>
+          <span class="story-arrow">↗</span>
         </a>
-        <a class="category-card category-live" href="/lessons/everyone-is-building-who-is-winning/">
-          <span class="category-icon icon-pink" aria-hidden="true">✳</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · AI, DISTRIBUTION &amp; CAPITAL</span>
-          <h3>Everyone is building. Who is actually winning?</h3>
-          <p>AI lowers the cost of making software. Customer trust, distribution, and demand remain hard to earn.</p>
-          <span class="category-bottom"><span>Read the editorial</span><span>7 min read</span></span>
+        <a class="story-row" href="/lessons/distribution-is-not-posting/">
+          <span class="story-number">02</span><div class="story-type">CUSTOMERS<br>&amp; GROWTH</div>
+          <div class="story-main"><h3>Distribution is not posting.</h3><p>Visibility is not a sales system. Understand the difference between being seen and being chosen.</p></div>
+          <span class="story-arrow">↗</span>
         </a>
-        <a class="category-card category-live" href="/lessons/list-at-home-or-list-abroad/">
-          <span class="category-icon icon-lilac" aria-hidden="true">◈</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · CAPITAL &amp; EXITS</span>
-          <h3>List at home or list abroad?</h3>
-          <p>October's fintech listings — MNT-Halan on the EGX, Airtel Money on the LSE, OPay's NYSE filing — and what was actually sold, to whom, and at what price.</p>
-          <span class="category-bottom"><span>Read the editorial</span><span>8 min read</span></span>
+        <a class="story-row" href="/lessons/how-to-verify-a-fintech-or-investment-partner-before-you-trust-it/">
+          <span class="story-number">03</span><div class="story-type">RISK<br>&amp; OPERATIONS</div>
+          <div class="story-main"><h3>Trust, but verify the partner.</h3><p>How to check the legal entity, regulator and real commercial relationship before you commit.</p></div>
+          <span class="story-arrow">↗</span>
         </a>
-
-        <a class="category-card category-live" href="/lessons/how-to-verify-a-fintech-or-investment-partner-before-you-trust-it/">
-          <span class="category-icon icon-lilac" aria-hidden="true">✓</span>
-          <span class="category-kicker">FOUNDER OPERATIONS · PARTNER DUE DILIGENCE</span>
-          <h3>How to verify a fintech or investment partner before you trust it</h3>
-          <p>Verify the legal entity, the relevant regulator, and the actual partnership before committing money or customer data.</p>
-          <span class="category-bottom"><span>Use the checklist</span><span>8 min read</span></span>
+        <a class="story-row" href="/lessons/the-search-for-affordable-computing-power/">
+          <span class="story-number">04</span><div class="story-type">TECHNOLOGY<br>&amp; INFRASTRUCTURE</div>
+          <div class="story-main"><h3>The search for affordable computing power.</h3><p>Infrastructure choices are business choices. Compare cost against reliability and the work you need done.</p></div>
+          <span class="story-arrow">↗</span>
         </a>
-
-                
-                <a class="category-card category-live" href="/lessons/the-search-for-affordable-computing-power/">
-          <span class="category-icon icon-blue" aria-hidden="true">⌁</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · AI &amp; INFRASTRUCTURE</span>
-          <h3>The search for affordable computing power</h3>
-          <p>Compare Hetzner, Agent37, and Contabo while planning for six concurrent client-facing AI agents on a tight monthly budget.</p>
-          <span class="category-bottom"><span>Read the field note</span><span>8 min read</span></span>
-        </a>
-
-<a class="category-card category-live" href="/lessons/the-tools-we-take-for-granted/">
-          <span class="category-icon icon-blue" aria-hidden="true">✳</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · AI &amp; TECHNOLOGY</span>
-          <h3>The tools we take for granted may be more powerful than we realize</h3>
-          <p>Move beyond individual tasks and discover how existing tools can preserve knowledge, reduce repetition, and support better workflows.</p>
-          <span class="category-bottom"><span>Read the field note</span><span>8 min read</span></span>
-        </a>
-
-<a class="category-card category-live" href="/lessons/choose-ai-model-by-cost-per-successful-task/">
-          <span class="category-icon icon-blue" aria-hidden="true">⌁</span>
-          <span class="category-kicker">FOUNDER FRAMEWORK · AI &amp; TECHNOLOGY</span>
-          <h3>The cheapest AI model is not always the cheapest to run</h3>
-          <p>Compare AI models by successful outcomes, quality, retries, latency, and total cost—not token prices alone.</p>
-          <span class="category-bottom"><span>Use the decision framework</span><span>7 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/before-your-hosting-provider-deletes-old-deployments/">
-          <span class="category-icon icon-lilac" aria-hidden="true">↻</span>
-          <span class="category-kicker">PRACTICAL AUDIT · INFRASTRUCTURE &amp; OPERATIONS</span>
-          <h3>Before your hosting provider deletes old deployments, check this</h3>
-          <p>Review Vercel retention, storage charges, and the releases you may need to recover safely.</p>
-          <span class="category-bottom"><span>Run the audit</span><span>7 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/connect-payments-to-paid-access/">
-          <span class="category-icon icon-blue" aria-hidden="true">₦</span>
-          <span class="category-kicker">PRACTICAL GUIDE · PAYMENTS &amp; PRODUCT DELIVERY</span>
-          <h3>Connect payments to paid access</h3>
-          <p>Verify payment, grant the right access once, and handle the gap between a successful charge and product delivery.</p>
-          <span class="category-bottom"><span>Read the guide</span><span>9 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/what-happens-when-your-payment-provider-fails/">
-          <span class="category-icon icon-lilac" aria-hidden="true">↗</span>
-          <span class="category-kicker">PRACTICAL GUIDE · OPERATIONS &amp; RELIABILITY</span>
-          <h3>What happens when your payment provider fails?</h3>
-          <p>Handle payment errors, pending transactions, duplicate-charge risks, and recovery without losing customer trust.</p>
-          <span class="category-bottom"><span>Read the guide</span><span>8 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/ship-launch-debug-repeat/">
-          <span class="category-icon icon-yellow" aria-hidden="true">↗</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · PRODUCT &amp; EXECUTION</span>
-          <h3>Ship. Launch. Debug. Repeat.</h3>
-          <p>Stop waiting for a perfect product. Ship the core, learn from real users, and improve with evidence.</p>
-          <span class="category-bottom"><span>Read the lesson</span><span>5 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/distribution-is-not-posting/">
-          <span class="category-icon icon-yellow" aria-hidden="true">↗</span>
-          <span class="category-kicker">FOUNDER FIELD NOTE · DISTRIBUTION</span>
-          <h3>Distribution is not posting</h3>
-          <p>Why visibility and marketing activity do not guarantee sales—and how to spend to learn.</p>
-          <span class="category-bottom"><span>Read the lesson</span><span>7 min read</span></span>
-        </a>
-
-        <a class="category-card category-live" href="/lessons/why-should-users-choose-your-product/">
-          <span class="category-icon icon-yellow" aria-hidden="true">◎</span>
-          <span class="category-kicker">START HERE · PUBLISHED LESSON</span>
-          <h3>Understand your customers</h3>
-          <p>Why would the right people choose your product over what they already use?</p>
-          <span class="category-bottom"><span>Read the lesson</span></span>
-        </a>
-        <a class="category-card category-live" href="/lessons/validate-the-idea/">
-          <span class="category-icon icon-pink" aria-hidden="true">✳</span>
-          <span class="category-kicker">PRACTICAL GUIDE · IDEA VALIDATION</span>
-          <h3>Validate the idea</h3>
-          <p>Test whether the problem matters before investing heavily in building a solution.</p>
-          <span class="category-bottom"><span>Read the guide</span></span>
-        </a>
-        <a class="category-card category-live" href="/lessons/product-is-invisible/">
-          <span class="category-icon icon-green" aria-hidden="true">↗</span>
-          <span class="category-kicker">FOUNDER FIELD GUIDE · DISTRIBUTION</span>
-          <h3>The distribution problem</h3>
-          <p>A useful product can still fail without a repeatable path to customers. Diagnose the bottleneck before adding more features.</p>
-          <span class="category-bottom"><span>Read the guide</span></span>
-        </a>
-          <a class="category-card category-live" href="/lessons/founder-distribution-foundations/">
-            <span class="category-icon icon-green" aria-hidden="true">↗</span>
-            <span class="category-kicker">FOUNDER FRAMEWORK · DISTRIBUTION · PART 1 OF 2</span>
-            <h3>Founder Distribution System: Start with the customer <span>Part 1</span></h3>
-            <p>Understand the problem, discover the audience, and map distribution routes that fit the product and buyer.</p>
-            <span class="category-bottom"><span>Read Part 1</span><span>9 min read</span></span>
-          </a>
-          <a class="category-card category-live" href="/lessons/founder-distribution-validation/">
-            <span class="category-icon icon-yellow" aria-hidden="true">✓</span>
-            <span class="category-kicker">FOUNDER FRAMEWORK · VALIDATION · PART 2 OF 2</span>
-            <h3>Founder Distribution System: Test what works <span>Part 2</span></h3>
-            <p>Run a 30-day validation programme, measure customer progress, and decide what deserves to become software.</p>
-            <span class="category-bottom"><span>Read Part 2</span><span>10 min read</span></span>
-          </a>
-          <a class="category-card category-live" href="/lessons/your-free-backend-isnt-always-available/">
-            <span class="category-icon icon-blue" aria-hidden="true">⌁</span>
-            <span class="category-kicker">FOUNDER GUIDE · INFRASTRUCTURE</span>
-            <h3>Your free backend isn't always available</h3>
-            <p>Understand inactivity policies, database availability, recovery, and the real cost of reliable infrastructure.</p>
-            <span class="category-bottom"><span>Read the guide</span><span>7 min read</span></span>
-          </a>
-        <a class="category-card category-live" href="/lessons/app-monetization/">
-          <span class="category-icon icon-blue" aria-hidden="true">₦</span>
-          <span class="category-kicker">FIELD GUIDE · MONETIZATION</span>
-          <h3>Your app doesn't need an app store to earn</h3>
-          <p>Choose a pricing model and connect customer discovery, payment, and paid access.</p>
-          <span class="category-bottom"><span>Read the field guide</span></span>
-        </a>
-        <a class="category-card category-live" href="/lessons/choose-what-to-build/">
-          <span class="category-icon icon-lilac" aria-hidden="true">⌘</span>
-          <span class="category-kicker">FRAMEWORK · FOUNDER DECISIONS</span>
-          <h3>Choose what to build</h3>
-          <p>Decide what to ship now, build next, test first, or deliberately leave aside.</p>
-          <span class="category-bottom"><span>Use the framework</span></span>
-        </a>
-        <article class="category-card category-manifesto">
-          <span class="manifesto-symbol" aria-hidden="true">“</span>
-          <h3>Useful knowledge should help you do something.</h3>
-          <p>Less theory for theory's sake. More clarity for the next decision.</p>
-          <a href="#approach" class="manifesto-link">How we think </a>
-        </article>
       </div>
-      <div style="display:flex;justify-content:center;margin-top:30px"><a class="button button-primary" href="/library/">Browse all published knowledge</a></div>
     </section>
 
-    <section class="featured-section">
-      <div class="featured-panel">
-        <div class="featured-copy">
-          <p class="eyebrow">FIRST LESSON · PRODUCT & CUSTOMERS</p>
-          <h2>Why should users<br>choose your <span>product?</span></h2>
-          <p>A practical lesson on the alternatives customers already have, the gap that matters, and how to explain your product's value clearly.</p>
-          <a class="button button-primary" href="/lessons/why-should-users-choose-your-product/">Read the lesson </a>
-        </div>
-        <div class="featured-visual" aria-hidden="true">
-          <div class="choice-card choice-before"><span>WHAT THEY DO TODAY</span><div class="choice-lines"><i></i><i></i><i></i></div></div>
-          
-          <div class="choice-card choice-after"><span>WHY CHOOSE YOU?</span><strong>Clear value.<br>Real difference.</strong><div class="choice-highlight"></div></div>
-          <span class="visual-spark spark-a">✳</span><span class="visual-spark spark-b">✦</span>
+    <section class="manifesto-section">
+      <div class="manifesto-left"><p class="section-index"><span>03</span> THE FK POINT OF VIEW</p><div class="manifesto-mark">FK<span>✳</span></div></div>
+      <div class="manifesto-right">
+        <h2>We don't repeat the headline.<br>We <em>interrogate the story.</em></h2>
+        <p>Funding announcements are not business outcomes. A product launch is not product-market fit. A partnership is not proof of distribution. We look beyond the claim to understand the mechanism, the evidence and the consequences for people building here.</p>
+        <div class="principles">
+          <div><span>01</span><strong>Evidence before excitement</strong><p>Separate verified outcomes from targets, promises and projections.</p></div>
+          <div><span>02</span><strong>Context before conclusions</strong><p>Understand the market, incentives and constraints around the story.</p></div>
+          <div><span>03</span><strong>Usefulness before noise</strong><p>Leave readers with a better question, decision or next move.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="approach section" id="approach">
-      <div class="approach-mark" aria-hidden="true">FK<span>✳</span></div>
-      <div class="approach-copy">
-        <p class="eyebrow">THE IDEA BEHIND THE LIBRARY</p>
-        <h2>Built by founders,<br><span>for founders.</span></h2>
-        <p>Founders Knowledge turns useful observations into clear lessons, practical frameworks, and ideas you can return to when the work gets difficult. We make room for nuance: not every business is the same, and no single answer fits every founder.</p>
-        <p class="approach-principle"><span>01</span> Clarity over noise <span>02</span> Practice over posturing <span>03</span> Progress over perfection</p>
+    <section class="paths-section section-pad">
+      <div class="section-heading">
+        <div><p class="section-index"><span>04</span> FIND YOUR NEXT MOVE</p><h2>Start where<br><em>you are.</em></h2></div>
+        <p class="heading-note">Explore ideas by the work in front of you. No generic playbook can replace good judgement — but the right knowledge can sharpen it.</p>
+      </div>
+      <div class="path-grid">
+        <a href="/library/" class="path-card path-dark"><span class="path-no">A / 01</span><div class="path-symbol">◎</div><h3>Find the<br>real problem.</h3><p>Customer understanding, validation and product value.</p><span class="path-link">Explore customer thinking ↗</span></a>
+        <a href="/lessons/founder-distribution-foundations/" class="path-card path-green"><span class="path-no">A / 02</span><div class="path-symbol">↗</div><h3>Reach the<br>right people.</h3><p>Distribution, acquisition, trust and routes to market.</p><span class="path-link">Explore distribution ↗</span></a>
+        <a href="/lessons/app-monetization/" class="path-card path-lilac"><span class="path-no">A / 03</span><div class="path-symbol">₦</div><h3>Build a business<br>that earns.</h3><p>Pricing, payments, revenue and business models.</p><span class="path-link">Explore monetization ↗</span></a>
+        <a href="/product-discovery/" class="path-card path-orange"><span class="path-no">A / 04</span><div class="path-symbol">⌁</div><h3>Understand the<br>landscape.</h3><p>Discover products, markets and emerging opportunities.</p><span class="path-link">Explore product discovery ↗</span></a>
       </div>
     </section>
-      <section class="newsletter section" id="newsletter">
-      <div class="newsletter-panel">
-        <div class="newsletter-copy">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>THE NEWSLETTER</p>
-          <h2>One useful lesson in your inbox, <span>every week.</span></h2>
-          <p>Founders Knowledge publishes a new lesson every day. The weekly letter picks the one that matters most to early founders — plus the number worth knowing — and delivers it in about three minutes.</p>
-        </div>
-        <form class="newsletter-form" id="newsletter-form" onsubmit="return false" aria-describedby="newsletter-soon-note">
-          <label for="newsletter-email">EMAIL ADDRESS</label>
-          <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" aria-disabled="true" disabled>
-          <button type="submit" disabled aria-disabled="true">Coming soon</button>
-          <p class="newsletter-soon" id="newsletter-soon-note"><strong>Honest note:</strong> the newsletter is not live yet — we have not chosen a provider, so no email is collected or stored anywhere. This form will start working the day the letter launches.</p>
-        </form>
-      </div>
+
+    <section class="closing-section">
+      <div class="closing-top"><span>FOUNDERS KNOWLEDGE / EST. FOR THE WORK</span><span>AFRICA, WITH A GLOBAL VIEW.</span></div>
+      <h2>Better questions.<br><em>Stronger businesses.</em></h2>
+      <div class="closing-bottom"><p>For founders, developers, product thinkers and the people making things happen.</p><a href="/library/" class="closing-button">Explore Founders Knowledge <span>↗</span></a></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="brand" href="/" aria-label="Founders Knowledge home"><span class="brand-mark" aria-hidden="true">FK</span><span class="brand-name">Founders <b>Knowledge</b></span></a>
-    <p>Built by founders, for founders.</p>
-    <a class="back-top" href="#main">Back to top </a>
+  <footer class="footer">
+    <a class="wordmark footer-wordmark" href="/"><span class="wordmark-symbol">F<span>K</span></span><span class="wordmark-name">FOUNDERS<br>KNOWLEDGE</span></a>
+    <p>Independent knowledge for people building in Africa.</p>
+    <div class="footer-links"><a href="/library/">Library</a><a href="/briefings/">Briefings</a><a href="/product-discovery/">Product discovery</a><a href="#content">Back to top ↑</a></div>
+    <span class="copyright">© FOUNDERS KNOWLEDGE</span>
   </footer>
   <script>
-    // Small, intentional interaction: keep the current navigation item visible on keyboard focus.
-    document.querySelectorAll('a').forEach(link => {
-      link.addEventListener('focus', () => link.classList.add('keyboard-focus'));
-      link.addEventListener('blur', () => link.classList.remove('keyboard-focus'));
-    });
+    const toggle=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('.main-nav');
+    toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open);});
   </script>
 </body>
 </html>
