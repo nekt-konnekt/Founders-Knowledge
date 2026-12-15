@@ -18,9 +18,9 @@
 <header class="site-head">
  <a class="brand" href="/" aria-label="Founders Knowledge home"><span class="brand-name">Founders<br>Knowledge<span class="brand-dot">.</span></span></a>
  <div class="head-description">AN INDEPENDENT JOURNAL FOR<br>AFRICAN BUILDERS &amp; THINKERS</div>
- <div class="head-tools"><a class="search-link" href="/library/" aria-label="Search the knowledge library">⌕</a><a class="subscribe" href="/library/">EXPLORE THE LIBRARY</a><button class="menu-toggle" aria-expanded="false" aria-label="Open menu">☰</button></div>
+ <div class="head-tools"><a class="search-link" href="/library/" aria-label="Search the knowledge library">⌕</a><a class="subscribe" href="/library/">EXPLORE THE LIBRARY</a><button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu"><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span></button></div>
 </header>
-<nav class="category-nav" aria-label="Main navigation">
+<nav class="category-nav" id="primary-navigation" aria-label="Main navigation">
  <a class="active" href="/">HOME</a><a href="/briefings/">BUSINESS</a><a href="/product-discovery/">PRODUCT</a><a href="/library/">TECHNOLOGY</a><a href="/lessons/founder-distribution-foundations/">DISTRIBUTION</a><a href="/library/">FIELD GUIDES</a><a href="/briefings/">BRIEFINGS</a>
 </nav>
 <main id="main">
@@ -82,8 +82,5 @@
  <section class="library-cta"><div><div class="pick-category">YOUR NEXT GOOD QUESTION STARTS HERE</div><h2>Make your next<br>move <em>informed.</em></h2></div><a class="red-button" href="/library/">EXPLORE THE KNOWLEDGE LIBRARY <b>→</b></a></section>
 </main>
 <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-name">Founders<br>Knowledge<span class="brand-dot">.</span></span></a><p>Independent knowledge for people building businesses, products and technology in Africa.</p><div class="footer-links"><a href="/library/">Library</a><a href="/briefings/">Briefings</a><a href="/product-discovery/">Product discovery</a><a href="#main">Back to top ↑</a></div><small>© FOUNDERS KNOWLEDGE</small></footer>
-<script>
-const menu=document.querySelector('.menu-toggle'), nav=document.querySelector('.category-nav');
-menu?.addEventListener('click',()=>{const opened=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!opened));nav.classList.toggle('nav-open',!opened);});
-</script>
+<script src="/assets/navigation.js" defer></script>
 </body></html>
