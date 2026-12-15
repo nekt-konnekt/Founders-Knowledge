@@ -86,20 +86,7 @@ Use these when the content type calls for them:
 Every lesson page uses the single FK design system: `assets/site.css` is the only
 stylesheet, and the page shell below is the only shell.
 
-**Theme v2 — "Hippo-sky" (2026-10-30):** sky-blue platform primary `#2e9bff`
-(deep link blue `#1668b8`), deep-navy ink `#12263a`, lime marker highlight
-`#c8f04b`, sky-tint surfaces `#e8f3ff`, pastel card bands (sky `#bfe0ff`, peach
-`#ffd9c4`, mint `#b9ecd2`), soft shadows and 1px `#a9c6de` borders — no purple,
-no hard offset shadows. In `site.css` the legacy token names are kept: `--purple`
-holds the sky-blue primary and `--yellow` holds the lime highlight. New OG
-artwork follows the shipped pattern (white background `#ffffff`, ink `#171717`,
-blue `#1d7fe0` mark and wordmark), as in the reference lesson's OG file
-(`assets/og/lessons/list-at-home-or-list-abroad.svg`). It is copied from the
-reference lesson (`lessons/list-at-home-or-list-abroad/`, 2026-10-22). Replace the
-`[BRACKETED]` placeholders with the lesson's own values; change nothing else in
-the shell. Editorial content (kicker text, title, dek, meta, cover art, sidebar
-labels and note, sections, callouts, takeaway, sources) is the lesson's own —
-the shell, classes and element order are not.
+**Current theme — warm editorial:** warm paper `#f5f1e9`, near-black ink `#11110f`, oxblood accent `#b20e18`, muted sand `#eadfd1`, warm grey borders `#d8d0c5`, DM Sans / Playfair Display / DM Mono typography. Avoid lime or acid-green accents and the retired sky-blue / pastel course-platform theme.
 
 ```html
 <!doctype html>
@@ -142,7 +129,7 @@ the shell, classes and element order are not.
   <meta name="twitter:image" content="[SAME OG IMAGE URL]">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/analytics.js" defer></script>
   <meta property="og:image:secure_url" content="[SAME OG IMAGE URL]">

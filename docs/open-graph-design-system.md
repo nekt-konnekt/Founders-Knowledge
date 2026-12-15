@@ -6,10 +6,10 @@ This is the canonical specification for share images used by lesson, field-note,
 
 - **Canvas:** 1200 × 630 px (1.91:1), landscape. Keep essential text and the brand inside a safe margin of at least 48 px.
 - **Background:** white (#FFFFFF) by default. Do not use sky blue as the full canvas unless a deliberate campaign variation calls for it.
-- **Brand:** place the FK mark and the “Founders Knowledge” name together at the **top-left**. The FK mark and wordmark use platform blue (#1D7FE0) and deep navy (#12263A). Maintain strong contrast and do not substitute a lime logo tile.
-- **Headline:** very large, heavy, deep navy (#12263A), editorial/post-style typography. The title is the main visual anchor; use deliberate line breaks and avoid tiny type.
-- **Supporting line:** one concise, readable sentence that states the lesson's central tension or takeaway.
-- **Visual:** one strong editorial subject or illustration, ideally on the right half. Lime (#C8F04B) is the main accent for shapes and annotations; use navy hand-drawn notes/icons sparingly to signal an active founder's field notes.
+- **Brand:** use the Founders Knowledge wordmark in near-black (#11110F) with oxblood red (#B20E18) as the primary accent. Keep the composition editorial, restrained and legible; do not use lime, acid green, blue platform styling or decorative stickers.
+- **Headline:** large, high-contrast typography with a clear reading order.
+- **Supporting line:** one concise sentence that states the lesson's central tension or takeaway.
+- **Visual:** one strong editorial subject or illustration, preferably grounded in African business or product contexts. Use warm paper (#F5F1E9), near-black (#11110F), oxblood (#B20E18) and muted sand (#EADFD1).
 - **Footer:** a small consistent label such as “FOUNDER FIELD NOTE • 7-MINUTE READ”, positioned near the bottom with clear spacing.
 
 ## Typography and hierarchy
