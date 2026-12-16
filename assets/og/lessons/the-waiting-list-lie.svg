@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fffdf7"/><rect x="34" y="34" width="1132" height="562" rx="28" fill="none" stroke="#191919" stroke-width="8"/>
+<text x="78" y="105" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#252525">FK  /  FOUNDERS KNOWLEDGE</text>
+<text x="78" y="235" font-family="Arial,sans-serif" font-size="84" font-weight="900" fill="#171717">THE WAITING</text>
+<text x="78" y="330" font-family="Arial,sans-serif" font-size="84" font-weight="900" fill="#6b3fe4">LIST LIE.</text>
+<text x="82" y="395" font-family="Arial,sans-serif" font-size="29" fill="#303030">Interest is not demand.</text>
+<rect x="755" y="135" width="325" height="315" rx="24" fill="#f5e9ff" stroke="#191919" stroke-width="7" transform="rotate(5 918 292)"/>
+<text x="815" y="215" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#252525">WAITLIST</text>
+<text x="810" y="290" font-family="Arial,sans-serif" font-size="67" font-weight="900" fill="#6b3fe4">1,000</text>
+<path d="M810 330h210M810 355h175M810 380h195" stroke="#272727" stroke-width="9" stroke-linecap="round"/>
+<circle cx="1020" cy="445" r="65" fill="#f6cb39" stroke="#191919" stroke-width="7"/><path d="M989 446l22 22 43-51" fill="none" stroke="#191919" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="535" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#222">COUNT COMMITMENTS, NOT APPLAUSE.</text>
+</svg>
