@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Monday 2026-12-28 (rolling 7-day horizon, extended 2026-12-21) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Tuesday 2026-12-29 (rolling 7-day horizon, extended 2026-12-22) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -453,7 +453,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The Founder's Calendar Is the Strategy: What Your Week Says You Value** (new from the founder-problem backlog — operations/decisions) | Founders say sales matter, then spend the week in meetings and fixes. Understand: why the calendar, not the plan, shows the real strategy. Build: a one-week time audit — selling, building, fixing, admin — against the one goal that matters. Do next: block two selling hours before opening email tomorrow. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-meeting-that-eats-the-week prices meetings; this one audits the whole week against strategy). Never present a full calendar as hard work — the mix is the point. Tuesday evergreen. |
+| Flagship | **The Founder's Calendar Is the Strategy: What Your Week Says You Value** — written 2026-12-22 (slug `founders-calendar-is-the-strategy`) | Founders say sales matter, then spend the week in meetings and fixes. Understand: why the calendar, not the plan, shows the real strategy. Build: a one-week time audit — selling, building, fixing, admin — against the one goal that matters. Do next: block two selling hours before opening email tomorrow. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-meeting-that-eats-the-week prices meetings; this one audits the whole week against strategy). Never present a full calendar as hard work — the mix is the point. Tuesday evergreen. |
 
 ## Wed 2026-12-23
 
@@ -490,3 +490,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The Year-End Review: What the Numbers Say Before You Plan January** (new from the founder-problem backlog — money/operations) | January plans built on feelings repeat December's mistakes. Understand: why a short year-end review — cash in, cash out, best customers, worst costs — beats a fresh plan written from memory. Build: a one-page review sheet from the year's bank and sales records. Do next: list the three numbers that will decide January, and where each will come from. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (weekly-numbers-review is the weekly habit; this one is the annual review before planning). Never present the review as accounting or tax advice. Monday evergreen. |
+
+## Tue 2026-12-29
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The First Price Increase: Raising Prices Without Losing the Customers You Have** (new from the founder-problem backlog — pricing/money) | Early prices are usually set too low to win the first customers, then fear freezes them. Understand: why a small, well-explained increase tests value better than a silent discount. Build: an increase routine — who hears first, what proof you show, what grandfathering you offer. Do next: list the customers who would stay at 10 percent more, and why. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-price-objection diagnoses "too expensive"; this one plans the increase). Never present a price rise as risk-free. Tuesday evergreen. |
