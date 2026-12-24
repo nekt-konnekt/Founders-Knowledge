@@ -40,6 +40,11 @@
       "fingerprint": "fb54ad8ee6e6c12d92ad3a31ce0fce08488893d74c0119ea9390646a55c68a3a",
       "channels": {},
       "lastAttemptAt": "2026-12-23T08:28:45.616Z"
+    },
+    "first-written-agreement": {
+      "fingerprint": "590281caf74fe32bdf411a5588ac3a8e186222f409f55b89261c34465f9aa77b",
+      "channels": {},
+      "lastAttemptAt": "2026-12-24T08:08:44.109Z"
     }
   }
 }
