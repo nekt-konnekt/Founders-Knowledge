@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Thursday 2026-12-31 (rolling 7-day horizon, extended 2026-12-24) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Friday 2027-01-01 (rolling 7-day horizon, extended 2026-12-25) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -471,7 +471,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The Quiet Week: Using Slow Days to Fix What Busy Weeks Hide** (new from the founder-problem backlog — operations) | Late December slows customers, not problems. Understand: why quiet weeks reveal broken prices, stale pages and unpaid invoices that busy weeks bury. Build: a quiet-week fix list — money owed, prices, broken links, one process to write down. Do next: pick the three fixes that cost nothing and do them before January. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (early-operations-audit is the general audit; this one is the seasonal slow-week repair). Never present rest as laziness — recovery is part of the point. Friday evergreen. |
+| Flagship | **The Quiet Week: Using Slow Days to Fix What Busy Weeks Hide** — written 2026-12-25 (slug `the-quiet-week`) | Late December slows customers, not problems. Understand: why quiet weeks reveal broken prices, stale pages and unpaid invoices that busy weeks bury. Build: a quiet-week fix list — money owed, prices, broken links, one process to write down. Do next: pick the three fixes that cost nothing and do them before January. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (early-operations-audit is the general audit; this one is the seasonal slow-week repair). Never present rest as laziness — recovery is part of the point. Friday evergreen. |
 
 ## Sat 2026-12-26
 
@@ -508,3 +508,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The January Offer: One Clear Offer for the Month Budgets Reopen** (new from the founder-problem backlog — sales/distribution) | January buyers return with fresh budgets and crowded inboxes. Understand: why one clear offer — who it is for, what changes, what it costs, when it starts — beats a general "we are back" message. Build: a one-page January offer from the work you already sell best. Do next: write the offer's five lines before the holidays end. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (demo-that-sells is the sales demo; january-restart is the return list; this one is the offer itself). Never present a discount as the offer — clarity is the offer. Thursday evergreen. |
+
+## Fri 2027-01-01
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The Follow-Up You Owe: Turning December Conversations Into January Sales** (new from the founder-problem backlog — sales/distribution) | December talks die in January inboxes. Understand: why a follow-up is not begging — it is finishing a conversation the buyer started, while memory is still warm. Build: a follow-up list from December chats, each with the buyer's own words, one clear next step and a date. Do next: write the five follow-ups before the first full working week. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (reference-customer turns a buyer into proof; january-restart is the return list; this one works the open conversations). Never present follow-up as pressure — one clear next step, then let go. Friday evergreen. |
