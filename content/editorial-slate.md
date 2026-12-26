@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Friday 2027-01-01 (rolling 7-day horizon, extended 2026-12-25) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Saturday 2027-01-02 (rolling 7-day horizon, extended 2026-12-26) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -477,7 +477,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The January Restart: Coming Back Before Your Customers Do** (new from the founder-problem backlog — operations/sales) | January rewards founders who prepared in December. Understand: why the first two weeks of January decide the quarter — budgets reopen, inboxes clear, competitors are still slow. Build: a restart list — invoices to send on day one, buyers to re-contact, one offer ready to go. Do next: write the five messages you will send in the first week of January. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-quiet-week is the December repair; this one is the January return). Never present rest over the holidays as falling behind. Saturday evergreen. |
+| Flagship | **The January Restart: Coming Back Before Your Customers Do** — written 2026-12-26 (slug `january-restart`) | January rewards founders who prepared in December. Understand: why the first two weeks of January decide the quarter — budgets reopen, inboxes clear, competitors are still slow. Build: a restart list — invoices to send on day one, buyers to re-contact, one offer ready to go. Do next: write the five messages you will send in the first week of January. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-quiet-week is the December repair; this one is the January return). Never present rest over the holidays as falling behind. Saturday evergreen. |
 
 ## Sun 2026-12-27
 
@@ -514,3 +514,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The Follow-Up You Owe: Turning December Conversations Into January Sales** (new from the founder-problem backlog — sales/distribution) | December talks die in January inboxes. Understand: why a follow-up is not begging — it is finishing a conversation the buyer started, while memory is still warm. Build: a follow-up list from December chats, each with the buyer's own words, one clear next step and a date. Do next: write the five follow-ups before the first full working week. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (reference-customer turns a buyer into proof; january-restart is the return list; this one works the open conversations). Never present follow-up as pressure — one clear next step, then let go. Friday evergreen. |
+
+## Sat 2027-01-02
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The Opening Balance: Start January Knowing Exactly What You Have** (new from the founder-problem backlog — money) | January decisions fail when the starting number is a feeling. Understand: why one agreed opening balance — cash in bank, money owed to you, money you owe — makes every January choice (hiring, spending, pricing) honest. Build: a one-page opening sheet from bank, invoice and debt records on the first working day. Do next: write the three numbers and the date you will check them again. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (13-week-cash-sheet is the rolling forecast; year-end review on 28 Dec looks back; this one fixes the starting line). Never present it as accounting or tax advice. Saturday evergreen. |
