@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Saturday 2027-01-02 (rolling 7-day horizon, extended 2026-12-26) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Sunday 2027-01-03 (rolling 7-day horizon, extended 2026-12-27) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -483,7 +483,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The Price Objection: When "Too Expensive" Means Something Else** (new from the founder-problem backlog — sales/pricing) | Buyers rarely mean the number alone. Understand: why "too expensive" usually hides unclear value, no budget owner, or fear of risk. Build: a reply routine — name the real objection, restate the outcome in money, offer a smaller proof step before any discount. Do next: write your three answers before the next sales call. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-discount-question is whether to discount; this one diagnoses the objection first). Never present discounting as the default reply. Sunday evergreen. |
+| Flagship | **The Price Objection: When "Too Expensive" Means Something Else** — written 2026-12-27 (slug `the-price-objection`) | Buyers rarely mean the number alone. Understand: why "too expensive" usually hides unclear value, no budget owner, or fear of risk. Build: a reply routine — name the real objection, restate the outcome in money, offer a smaller proof step before any discount. Do next: write your three answers before the next sales call. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-discount-question is whether to discount; this one diagnoses the objection first). Never present discounting as the default reply. Sunday evergreen. |
 
 ## Mon 2026-12-28
 
@@ -520,3 +520,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The Opening Balance: Start January Knowing Exactly What You Have** (new from the founder-problem backlog — money) | January decisions fail when the starting number is a feeling. Understand: why one agreed opening balance — cash in bank, money owed to you, money you owe — makes every January choice (hiring, spending, pricing) honest. Build: a one-page opening sheet from bank, invoice and debt records on the first working day. Do next: write the three numbers and the date you will check them again. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (13-week-cash-sheet is the rolling forecast; year-end review on 28 Dec looks back; this one fixes the starting line). Never present it as accounting or tax advice. Saturday evergreen. |
+
+## Sun 2027-01-03
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The First Week Back: Selling Before You Feel Ready** (new from the founder-problem backlog — sales/operations) | The first full week of January tempts founders to keep preparing. Understand: why readiness is a feeling that arrives after contact, not before — buyers reply to messages sent, not plans polished. Build: a first-week rule — contact before noon, prepare after; five sends a day from the restart list. Do next: block the first week's mornings for outreach before the week begins. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (january-restart is the December preparation; this one is executing in week one). Never present rest over the holidays as falling behind. Sunday evergreen. |
