@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Sunday 2027-01-03 (rolling 7-day horizon, extended 2026-12-27) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Monday 2027-01-04 (rolling 7-day horizon, extended 2026-12-28) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -489,7 +489,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The Year-End Review: What the Numbers Say Before You Plan January** (new from the founder-problem backlog — money/operations) | January plans built on feelings repeat December's mistakes. Understand: why a short year-end review — cash in, cash out, best customers, worst costs — beats a fresh plan written from memory. Build: a one-page review sheet from the year's bank and sales records. Do next: list the three numbers that will decide January, and where each will come from. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (weekly-numbers-review is the weekly habit; this one is the annual review before planning). Never present the review as accounting or tax advice. Monday evergreen. |
+| Flagship | **The Year-End Review: What the Numbers Say Before You Plan January** — written 2026-12-28 (slug `year-end-review`) | January plans built on feelings repeat December's mistakes. Understand: why a short year-end review — cash in, cash out, best customers, worst costs — beats a fresh plan written from memory. Build: a one-page review sheet from the year's bank and sales records. Do next: list the three numbers that will decide January, and where each will come from. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (weekly-numbers-review is the weekly habit; this one is the annual review before planning). Never present the review as accounting or tax advice. Monday evergreen. |
 
 ## Tue 2026-12-29
 
@@ -526,3 +526,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The First Week Back: Selling Before You Feel Ready** (new from the founder-problem backlog — sales/operations) | The first full week of January tempts founders to keep preparing. Understand: why readiness is a feeling that arrives after contact, not before — buyers reply to messages sent, not plans polished. Build: a first-week rule — contact before noon, prepare after; five sends a day from the restart list. Do next: block the first week's mornings for outreach before the week begins. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (january-restart is the December preparation; this one is executing in week one). Never present rest over the holidays as falling behind. Sunday evergreen. |
+
+## Mon 2027-01-04
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The Stop-Doing List: What Your Company Will Quit This Year** (new from the founder-problem backlog — operations/decisions) | January plans only add; small teams drown in additions. Understand: why every new priority needs a named thing it replaces — hours are fixed even when ambition is not. Build: a stop-doing list from the year-end review — offers, customers, meetings, reports to quit, pause or hand over. Do next: write three stops and tell the team before adding one new thing. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (founders-calendar-is-the-strategy audits the week; sell-or-shut-down-a-declining-unit kills a unit; this one quits tasks and offers to free hours). Never present quitting as failure — it is how focus is bought. Monday evergreen. |
