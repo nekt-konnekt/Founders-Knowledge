@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fffaf1"/>
+<rect x="34" y="34" width="1132" height="562" rx="30" fill="#fff" stroke="#201c38" stroke-width="8"/>
+<rect x="68" y="68" width="1064" height="494" rx="22" fill="#f6eaff"/>
+<text x="104" y="132" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4" fill="#5b35a5">FOUNDERS KNOWLEDGE  /  FOUNDER DECISIONS</text>
+<text x="104" y="240" font-family="Arial,sans-serif" font-size="72" font-weight="800" fill="#201c38">YOUR FIRST</text>
+<text x="104" y="322" font-family="Arial,sans-serif" font-size="72" font-weight="800" fill="#201c38">PARTNERSHIP</text>
+<text x="108" y="386" font-family="Arial,sans-serif" font-size="29" font-weight="600" fill="#4c4660">What to agree before you share customers</text>
+<g transform="translate(810 165)">
+<rect x="0" y="0" width="235" height="120" rx="18" fill="#ffdc70" stroke="#201c38" stroke-width="6"/>
+<text x="117" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#201c38">PARTNER A</text>
+<path d="M45 74h145M45 92h105" stroke="#201c38" stroke-width="8" stroke-linecap="round"/>
+<rect x="88" y="170" width="235" height="120" rx="18" fill="#a7e7d5" stroke="#201c38" stroke-width="6"/>
+<text x="205" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#201c38">PARTNER B</text>
+<path d="M133 244h145M133 262h105" stroke="#201c38" stroke-width="8" stroke-linecap="round"/>
+<path d="M118 125 C118 145 165 145 165 168 M236 125 C236 145 205 145 205 168" fill="none" stroke="#5b35a5" stroke-width="10" stroke-linecap="round"/>
+<circle cx="174" cy="148" r="17" fill="#ff6b62" stroke="#201c38" stroke-width="5"/>
+</g>
+<text x="106" y="510" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#5b35a5">CUSTOMER OWNERSHIP · CONTRIBUTIONS · MONEY · EXIT</text>
+<text x="106" y="548" font-family="Arial,sans-serif" font-size="18" fill="#6b6478">Think clearly. Build deliberately.</text>
+</svg>
