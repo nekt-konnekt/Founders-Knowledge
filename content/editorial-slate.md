@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Tuesday 2027-01-05 (rolling 7-day horizon, extended 2026-12-29) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Wednesday 2027-01-06 (rolling 7-day horizon, extended 2026-12-30) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -501,7 +501,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The First Support Promise: How Fast You Reply Is Part of the Product** (new from the founder-problem backlog — customers/operations) | Early customers judge the company by the first problem, not the pitch. Understand: why reply speed and honesty buy trust that features cannot — silence reads as disappearance. Build: a support promise a two-person team can keep — hours, first-reply target, what happens when you cannot fix it today. Do next: write the promise where customers can see it, then staff it for one week. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (support-inbox-product-roadmap turns tickets into product input; this one sets the reply promise). Never promise 24/7 cover a small team cannot staff. Wednesday evergreen. |
+| Flagship | **The First Support Promise: How Fast You Reply Is Part of the Product** — written 2026-12-30 (slug `first-support-promise`) | Early customers judge the company by the first problem, not the pitch. Understand: why reply speed and honesty buy trust that features cannot — silence reads as disappearance. Build: a support promise a two-person team can keep — hours, first-reply target, what happens when you cannot fix it today. Do next: write the promise where customers can see it, then staff it for one week. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (support-inbox-product-roadmap turns tickets into product input; this one sets the reply promise). Never promise 24/7 cover a small team cannot staff. Wednesday evergreen. |
 
 ## Thu 2026-12-31
 
@@ -538,3 +538,9 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The Price You Said Out Loud: Quoting Without Apologising** (new from the founder-problem backlog — pricing/sales) | Early founders soften the number before the buyer reacts, and train buyers to negotiate. Understand: why the quote is a test of your own belief — hesitation invites discounting more than price does. Build: a quoting routine — scope in writing, one number, what it includes, silence after. Do next: rehearse the number out loud before the next quote and send it without a discount attached. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (price-objection is the buyer pushing back; this one is the founder undermining the quote first). Never present confidence as a substitute for a price the work can support. Tuesday evergreen. |
+
+## Wed 2027-01-06
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The List You Own: Customers You Can Reach Without Renting Attention** (new from the founder-problem backlog — distribution/customers) | Platforms lend you an audience and can take it back. Understand: why a customer list you own — names, contacts, permission — is an asset, while followers on someone else's platform are rented reach. Build: a simple owned list from sales, support and sign-ups, with permission recorded and a backup you control. Do next: export and check the list you already have before adding one new follower. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (distribution-is-not-posting is about channels; this one is owning the contact list itself). Never present collecting contacts without permission as acceptable. Wednesday evergreen. |
