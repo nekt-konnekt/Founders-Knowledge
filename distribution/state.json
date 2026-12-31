@@ -45,6 +45,11 @@
       "fingerprint": "590281caf74fe32bdf411a5588ac3a8e186222f409f55b89261c34465f9aa77b",
       "channels": {},
       "lastAttemptAt": "2026-12-24T08:08:44.109Z"
+    },
+    "january-offer": {
+      "fingerprint": "101c4fecc8ede5faa58412fff031ba0f9fd6fd4435f58454b41f4a1925604505",
+      "channels": {},
+      "lastAttemptAt": "2026-12-31T10:18:24.241Z"
     }
   }
 }
