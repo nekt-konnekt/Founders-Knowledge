@@ -1,6 +1,6 @@
 # Founders Knowledge — Weekly Editorial Slate
 
-**Week:** Saturday 2026-10-24 → Wednesday 2027-01-06 (rolling 7-day horizon, extended 2026-12-30) · **Drafted:** Fri 2026-10-23
+**Week:** Saturday 2026-10-24 → Thursday 2027-01-07 (rolling 7-day horizon, extended 2026-12-31) · **Drafted:** Fri 2026-10-23
 **Format per day (LESSONS ONLY, 2026-11-14):** 1 Flagship lesson that passes the **Understand / Build / Do** gate, angled at **early founders** (pre-seed/seed, small teams). The briefings stream is STOPPED — no new briefs; the 53 live briefs stay as an archive. **Teardowns are retired as a category** (company stories become worked examples inside lessons, or evidence only). **Practicals are flagship-eligible.**
 **Source tags:** (C) = confirmed by primary/official source or company statement · (R) = reported by reputable press, not independently verified · (D) = dataset figure — trackers differ, cite the tracker by name.
 **Briefing rule (STOPPED 2026-11-14):** the briefings stream is retired. Do not add briefing rows; convert a briefing candidate into a lesson framing or drop it. The 53 live briefs stay as an archive.
@@ -507,7 +507,7 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
-| Flagship | **The January Offer: One Clear Offer for the Month Budgets Reopen** (new from the founder-problem backlog — sales/distribution) | January buyers return with fresh budgets and crowded inboxes. Understand: why one clear offer — who it is for, what changes, what it costs, when it starts — beats a general "we are back" message. Build: a one-page January offer from the work you already sell best. Do next: write the offer's five lines before the holidays end. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (demo-that-sells is the sales demo; january-restart is the return list; this one is the offer itself). Never present a discount as the offer — clarity is the offer. Thursday evergreen. |
+| Flagship | **The January Offer: One Clear Offer for the Month Budgets Reopen** — written 2026-12-31 (slug `january-offer`) | January buyers return with fresh budgets and crowded inboxes. Understand: why one clear offer — who it is for, what changes, what it costs, when it starts — beats a general "we are back" message. Build: a one-page January offer from the work you already sell best. Do next: write the offer's five lines before the holidays end. | Evergreen, seasonal. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (demo-that-sells is the sales demo; january-restart is the return list; this one is the offer itself). Never present a discount as the offer — clarity is the offer. Thursday evergreen. |
 
 ## Fri 2027-01-01
 
@@ -544,3 +544,10 @@ Deliberately avoided repeating the existing library: idea validation and choosin
 | Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
 |---|---|---|---|---|
 | Flagship | **The List You Own: Customers You Can Reach Without Renting Attention** (new from the founder-problem backlog — distribution/customers) | Platforms lend you an audience and can take it back. Understand: why a customer list you own — names, contacts, permission — is an asset, while followers on someone else's platform are rented reach. Build: a simple owned list from sales, support and sign-ups, with permission recorded and a backup you control. Do next: export and check the list you already have before adding one new follower. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (distribution-is-not-posting is about channels; this one is owning the contact list itself). Never present collecting contacts without permission as acceptable. Wednesday evergreen. |
+
+## Thu 2027-01-07
+
+| Slot | Working title / topic | Angle for early founders | Source leads | Notes / displacement risk |
+|---|---|---|---|---|
+| Flagship | **The Second Price: What Renewal Teaches You About Your First Quote** (new from the founder-problem backlog — pricing/customers) | The first sale proves interest; the renewal proves value. Understand: why a customer who renews at the same or higher price is stronger evidence than any first purchase — and what a quiet non-renewal is really telling you. Build: a renewal check — who renews when, what result they can point to, what you will ask before the date. Do next: list every January renewal and write the result each customer got, in their words. | Evergreen. Method only — no external figures needed. Illustrative examples must be labelled hypothetical per the standard. | Verify absent from the library before drafting (the-price-rise is raising prices; renewal-you-forgot is your own subscriptions; this one is customers renewing with you). Never present a renewal discount as the default save. Thursday evergreen. |
+
